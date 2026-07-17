@@ -1,14 +1,13 @@
 #include <stdio.h>
 
 int main(){
-    int a=10,b=5;
-    float c=1.2;
-    char grade='A';
-    char subject[12] = "programming";
-    printf("int = %d , %d \n",a,b);
-    printf("float = %f \n",c);
-    printf("char = %c \n",grade);
-    printf("stiring = %s \n",subject);
+    float point;
+    char name[20];
+    printf("Enter your name : ");
+    scanf("%s",name);
+    printf("Enter your point : ");
+    scanf("%f",&point);
 
+    printf("name : %s, point : %0.1f\n",name,point);
     return 0;
 }
