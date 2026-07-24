@@ -1,13 +1,10 @@
 #include <stdio.h>
 
 int main(){
-    float point;
-    char name[20];
-    printf("Enter your name : ");
-    scanf("%s",name);
-    printf("Enter your point : ");
-    scanf("%f",&point);
-
-    printf("name : %s, point : %0.1f\n",name,point);
+    int num1,num2;
+    printf("Enter Num1 : ");
+    scanf("%d",&num1);
+    printf("Enter Num1 : ");
+    scanf("%d",&num1);
     return 0;
 }
