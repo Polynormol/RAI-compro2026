@@ -1,42 +1,28 @@
 #include <stdio.h>
-#include <string.h>
 
-int main(){
-    char name[20],grade;
-    int cal,phy,sci;
+int main(void) {
+    char name[20];
+    int cal, phy, sci;
     float avg;
+    char grade;
+
     printf("Enter your name: ");
-    scanf("%s",name);
+    scanf("%19s", name);
     printf("Enter your Calculus score: ");
-    scanf("%d",&cal);
-    printf("Enter your Physic score : ");
-    scanf("%d",&phy);
+    scanf("%d", &cal);
+    printf("Enter your Physic score: ");
+    scanf("%d", &phy);
     printf("Enter your Science score: ");
-    scanf("%d",&sci);
-    avg = (cal + phy + sci)/3.0 ;
-    printf("%s,your average is %.2f\n",name,avg);
-    if (avg >= 80)
-    {
-        grade = 'A';
-    }
-    else if (avg >= 70 && avg < 80)
-    {
-        grade = 'B';
-    }
-    else if (avg >= 60 && avg < 70)
-    {
-        grade = 'C';
-    }
-    else if (avg >= 50 && avg < 60)
-    {
-        grade = 'D';
-    }
-    else if (avg < 50)
-    {
-        grade = 'F';
-    }
-    printf("%s,your average is %.2f.You got grade %c\n",name,avg,grade);
-    
-    
+    scanf("%d", &sci);
+
+    avg = (cal + phy + sci) / 3.0f;
+
+    if (avg >= 80) grade = 'A';
+    else if (avg >= 70) grade = 'B';
+    else if (avg >= 60) grade = 'C';
+    else if (avg >= 50) grade = 'D';
+    else grade = 'F';
+
+    printf("%s, your average is %.2f. You got grade %c\n", name, avg, grade);
     return 0;
 }
